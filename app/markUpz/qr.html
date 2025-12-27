@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR-Generator</title>
+    <link rel="stylesheet" href="/css/output.css">
+</head>
+
+<body class="bg-[#011811] min-h-lvh min-w-lvw flex justify-center items-center">
+    <div class="h-[40%] sm:w-[30%] w-[80%] ">
+        <form id="qr-form" class="flex flex-col w-full px-4 ">
+            <input id="qrInput" name="input-url" type="text" placeholder="Enter text or url"
+                class="p-4 rounded-md bg-[#d5f4df] mb-4 ring-[0.3px] focus:ring-[#81c004] focus:outline-none focus:ring-3 placeholder:text-black placeholder:font-semibold">
+            <button type="submit" id="qr-button"
+                class="p-2 mb-4 rounded-md bg-[#60a6fc] text-white mx-auto w-full cursor-pointer hover:bg-[#573ae9]">generate
+                QR</button>
+        </form>
+        <div id="images-container" class="flex flex-row justify-between mt-4  px-4 hidden">
+            <div id="png-image-container">
+
+                <img id="qr-image" class="h-32 w-32" src="" alt="qrimage">
+                <a href="" id="downloadPng" download=""><button
+                        class="p-3 my-4 rounded-md bg-[#60a6fc] text-white mx-auto w-full cursor-pointer hover:bg-[#573ae9]">Save
+                        as PNG</button></a>
+            </div>
+
+            <div id="svg-image-container" class="">
+
+                <img id="qr-image-svg" class="h-32 w-32" src="" alt="qrimageSVG">
+                <a href=""  id="downloadSvg" download="">
+                    <button
+                        class="p-3 my-4 rounded-md bg-[#60a6fc] text-white mx-auto w-full cursor-pointer hover:bg-[#573ae9]">Save
+                        as SVG</button></a>
+            </div>
+        </div>
+    </div>
+    <script src="/js/qr.js"></script>
+</body>
+
+</html>

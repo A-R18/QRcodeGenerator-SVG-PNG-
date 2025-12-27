@@ -1,0 +1,26 @@
+{
+  "name": "tooldeveloped",
+  "version": "1.0.0",
+  "description": "Tools developed for dailylife ease",
+  "keywords": [
+    "QR",
+    "code"
+  ],
+  "license": "ISC",
+  "author": "Sardar Abdullah Rashid",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "qrcode": "^1.5.4",
+    "tailwindcss": "^4.1.18"
+  }
+}
