@@ -4,7 +4,9 @@ const QRCode = require("qrcode");
 
 router.get("/create-qr", async (req, res) => {
     const text = req.query.text;
+    console.log(text);
     try {
+        console.log("hits");
         const options = {
             type: "png",
             width: 300,   // bigger = sharper

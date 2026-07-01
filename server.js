@@ -4,7 +4,7 @@ const path = require("path");
 const port = process.env.port || 8000;
 app.use(express.static(path.join(__dirname, ("app"))));
 
-const qrRoutes = require("./app/route/qr-Route"); // adjust path
+const qrRoutes = require("./app/route/qr-Route.js"); // adjust path
 
 app.use("/", qrRoutes); // mount router
 app.listen(port, () => {

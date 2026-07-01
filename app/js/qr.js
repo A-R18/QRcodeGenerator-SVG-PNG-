@@ -17,10 +17,10 @@ document.addEventListener("DOMContentLoaded", () => {
     } else {
       imgDiv.classList.remove("hidden");
       const inputText = qrInput.value;
-      //   console.log(inputText);
-      const pngUrl = `/create-qr?text=${encodeURIComponent(inputText)}`;
-      const svgUrl = `/create-svg-qr?text=${encodeURIComponent(inputText)}`;
-
+      console.log(inputText);
+      const pngUrl = `create-qr?text=${encodeURIComponent(inputText)}`;
+      const svgUrl = `create-svg-qr?text=${encodeURIComponent(inputText)}`;
+      console.log(pngUrl);
       downloadPng.href = pngUrl;
       qrImage.src = pngUrl;
 
